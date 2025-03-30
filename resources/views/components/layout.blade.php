@@ -4,9 +4,8 @@
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-
-	<title>{{ $heading }}</title>
 	<script src="https://cdn.tailwindcss.com"></script>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 
 	<!-- Fonts -->
 	<link rel="preconnect" href="https://fonts.bunny.net">
@@ -14,13 +13,28 @@
 </head>
 
 <body>
-	<header>
-		<div class="flex">
+
+	{{-- Header --}}
+	<header class="flex justify-between px-60 py-3 items-center">
+		<div class="flex items-center justify-start min-w-40">
+			LOGO
+		</div>
+		<nav class="flex">
 			<x-nav-link href="/" :active="request()->is('/')">Home</x-nav-link>
-			<x-nav-link href="/posts" :active="request()->is('/posts')">Posts</x-nav-link>
+			<x-nav-link href="/posts" :active="request()->is('posts')">Posts</x-nav-link>
+			<x-nav-link href="/tecnologia" :active="request()->is('Tecnologia')">Tecnologia</x-nav-link>
+			<x-nav-link href="/lifestyle" :active="request()->is('lifestyle')">Lifestyle</x-nav-link>
+			<x-nav-link href="/sobre" :active="request()->is('sobre')">Sobre</x-nav-link>
+		</nav>
+		<div class="flex min-w-40">
+			<x-nav-link href="login" :active="request()->is('login')">Entrar</x-nav-link>
+			<x-nav-link href="cadastro" :active="request()->is('cadastro')">Cadastrar</x-nav-link>
 		</div>
 	</header>
-	<h1>{{ $heading }}</h1>
+
+	<main class="">
+		{{ $slot }}
+	</main>
 </body>
 
 </html>

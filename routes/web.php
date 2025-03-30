@@ -13,3 +13,11 @@ Route::get('posts', function () {
 Route::get('post', function () {
 	return view('post');
 });
+
+Route::get('login', function () {
+	dd('Login page');
+});
+
+Route::get('cadastro', function () {
+	dd('Register page');
+});
