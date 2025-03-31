@@ -1,42 +1,89 @@
 <x-layout>
 
+	{{-- Color pallete
+
+		#563B27
+		#816550
+		#AC9786
+		#D6C4B6
+		#FFD1AE
+	--}}
 
 	{{-- Presentation section --}}
-	<div class="flex flex-col justify-center gap-5 items-center h-60"
-		style="background: linear-gradient(267deg, #204F95 -11.21%, #0A192F 56.45%, #204F95 115.08%);">
-		<h1 class="text-4xl font-bold text-white">Bem vindo, visitante</h1>
-		<p class="text-white">O que acha de conferir as minhas postagens mais recentes abaixo?</p>
+	<div class="flex flex-col justify-center gap-5">
+		<img src="https://placehold.co/1920x600" alt="">
 	</div>
 
 	{{-- Main section of the home page --}}
-
-
-	{{-- Recent posts section --}}
 	<div class="mx-96 my-8 flex gap-16">
+
+		{{-- Recent posts section --}}
 		<section class="w-[70%]">
+
 			<div class="mb-8">
-				<h2 class="text-3xl font-bold">Posts mais recentes</h2>
+				<h2 class="text-3xl font-bold text-[#563B27]">Posts mais recentes</h2>
 			</div>
 
-			<article class="flex flex-col gap-2">
-				<div>
-					<img src="https://placehold.co/500x280" alt="Imagem do post" class="w-full">
-				</div>
+			@for ($i = 0; $i < 6; $i++)
 
-				<div class="">
-					<h3 class="text-2xl my-4 font-medium">Exemplo de título do post</h3>
-					<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus sunt suscipit porro illo vero corporis delectus tempore repudiandae dolores hic itaque magnam quis, ut autem odio quas nobis impedit saepe?...</p>
+				<article class="flex flex-col gap-2 mb-[66px]">
 					<div>
-						<div>
-							<i class="fa fa-heart"></i>
+						<img src="https://placehold.co/500x220" alt="Imagem do post" class="w-full">
+					</div>
+
+					<div class="">
+						<h3 class="text-2xl my-4 font-medium">Exemplo de título do post</h3>
+						<p class="h-24 overflow-hidden text-ellipsis mb-2">
+							Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus sunt suscipit porro illo vero corporis
+							delectus tempore repudiandae dolores hic itaque magnam quis, ut autem odio quas nobis impedit saepe? Lorem
+							ipsum dolor sit amet consectetur adipisicing elit. Natus sunt suscipit porro illo vero corporis delectus
+							tempore
+							repudiandae dolores hic itaque magnam quis, ut autem odio quas nobis impedit saepe? Lorem ipsum dolor sit
+							amet consectetur adipisicing elit. Natus sunt suscipit porro illo vero corporis delectus tempore
+							repudiandae dolores hic itaque magnam quis, ut autem odio quas nobis impedit saepe?Lorem ipsum dolor sit
+							amet consectetur adipisicing elit. Natus sunt suscipit porro illo vero corporis delectus tempore
+							repudiandae dolores hic itaque magnam quis, ut autem odio quas nobis impedit saepe?
+						</p>
+
+						<hr />
+
+						<div class="flex justify-between mt-2.5">
+							<div class="flex ">
+								<div>
+									<p class="font-medium">Nome do autor</p>
+									<small>01/01/2021</small>
+								</div>
+							</div>
+							<div class="flex justify-end gap-6">
+								<div class="flex items-start gap-1">
+									<small>100 Visualizações</small>
+								</div>
+								<div class="flex items-start gap-1">
+									<small>100 Comentários</small>
+								</div>
+							</div>
 						</div>
 					</div>
-				</div>
-			</article>
+				</article>
+
+			@endfor
+
+
 
 		</section>
-		<aside class="bg-gray-100 w-[30%]">
-			aside
+
+		{{-- Aside section --}}
+		<aside class="w-[30%] bg-[#FFD1AE] h-fit py-3">
+			{{-- <h2 class="text-3xl font-bold text-white">Sobre o autor</h2> --}}
+			<div class="w-fit mx-auto my-6">
+				<img src="https://media.gettyimages.com/id/1410538853/pt/foto/young-man-in-the-public-park.jpg?s=612x612&w=gi&k=20&c=F2rYTImwWNoeMXiH71vEVoTF2nQKLAx9LNgIWa6o1fM=" alt="Foto do autor" class="w-20 rounded-full aspect-square object-cover">
+			</div>
+
+			<div class="w-[75%] mx-auto text-sm font-medium text-justify">
+				<p class="mb-5 text-sm/5.5">Olá, pessoal! </p>
+				<p class="mb-5 text-sm/5.5">Sou André, autor do [nome do blog]. Sou um amante da Palavra do Senhor, de tecnologia e esportes (sejam eles físicos ou eletrônicos). Espero que o meu conteúdo contenha alguma relevância para os senhores leitores, e seja edificante espiritualmente.</p>
+				<p class="mb-5 text-sm/5.5">Bom proveito!</p>
+			</div>
 		</aside>
 	</div>
 </x-layout>
