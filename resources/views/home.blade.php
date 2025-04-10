@@ -1,14 +1,5 @@
 <x-layout>
 
-	{{-- Color pallete
-
-		#563B27
-		#816550
-		#AC9786
-		#D6C4B6
-		#FFD1AE
-	--}}
-
 	{{-- Presentation section --}}
 	<div class="flex flex-col justify-center gap-5">
 		<img src="https://placehold.co/1920x600" alt="">
@@ -21,7 +12,7 @@
 		<section class="w-[70%]">
 
 			<div class="mb-8">
-				<h2 class="text-3xl font-bold text-[#563B27]">Posts mais recentes</h2>
+				<h2 class="text-3xl font-bold text-[#573C27]">Posts mais recentes</h2>
 			</div>
 
 			@for ($i = 0; $i < 6; $i++)
@@ -32,18 +23,20 @@
 					</div>
 
 					<div class="">
-						<h3 class="text-2xl my-4 font-medium">Exemplo de título do post</h3>
-						<p class="h-24 overflow-hidden text-ellipsis mb-2">
-							Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus sunt suscipit porro illo vero corporis
-							delectus tempore repudiandae dolores hic itaque magnam quis, ut autem odio quas nobis impedit saepe? Lorem
-							ipsum dolor sit amet consectetur adipisicing elit. Natus sunt suscipit porro illo vero corporis delectus
-							tempore
-							repudiandae dolores hic itaque magnam quis, ut autem odio quas nobis impedit saepe? Lorem ipsum dolor sit
-							amet consectetur adipisicing elit. Natus sunt suscipit porro illo vero corporis delectus tempore
-							repudiandae dolores hic itaque magnam quis, ut autem odio quas nobis impedit saepe?Lorem ipsum dolor sit
-							amet consectetur adipisicing elit. Natus sunt suscipit porro illo vero corporis delectus tempore
-							repudiandae dolores hic itaque magnam quis, ut autem odio quas nobis impedit saepe?
-						</p>
+						<a href="post/{{ $i }}">
+							<h3 class="text-2xl my-4 font-medium">Exemplo de título do post</h3>
+							<p class="h-24 overflow-hidden text-ellipsis mb-2">
+								Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus sunt suscipit porro illo vero corporis
+								delectus tempore repudiandae dolores hic itaque magnam quis, ut autem odio quas nobis impedit saepe? Lorem
+								ipsum dolor sit amet consectetur adipisicing elit. Natus sunt suscipit porro illo vero corporis delectus
+								tempore
+								repudiandae dolores hic itaque magnam quis, ut autem odio quas nobis impedit saepe? Lorem ipsum dolor sit
+								amet consectetur adipisicing elit. Natus sunt suscipit porro illo vero corporis delectus tempore
+								repudiandae dolores hic itaque magnam quis, ut autem odio quas nobis impedit saepe?Lorem ipsum dolor sit
+								amet consectetur adipisicing elit. Natus sunt suscipit porro illo vero corporis delectus tempore
+								repudiandae dolores hic itaque magnam quis, ut autem odio quas nobis impedit saepe?
+							</p>
+						</a>
 
 						<hr />
 

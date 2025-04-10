@@ -5,13 +5,17 @@
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<script src="https://cdn.tailwindcss.com"></script>
-	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+		integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+		crossorigin="anonymous" referrerpolicy="no-referrer" />
 
 	<!-- Fonts -->
 	<link rel="preconnect" href="https://fonts.bunny.net">
 	<link href="https://fonts.bunny.net/css?family=instrument-sans:400,500,600" rel="stylesheet" />
 
 	<title #heading>Blog do André</title>
+
+	@vite(['resources/js/app.js', 'resources/css/app.css'])
 </head>
 
 <body>
@@ -38,8 +42,23 @@
 		{{ $slot }}
 	</main>
 
-	<footer>
-
+	<footer class="bg-[#573C27] text-white px-32 py-10">
+		<div>
+			<ul>
+				<li>
+					<x-nav-link  href="/posts">Posts</x-nav-link>
+				</li>
+				<li>
+					<x-nav-link href="/tecnologia">Tecnologia</x-nav-link>
+				</li>
+				<li>
+					<x-nav-link href="/lifestyle">Lifestyle</x-nav-link>
+				</li>
+				<li>
+					<x-nav-link href="/sobre">Sobre</x-nav-link>
+				</li>
+			</ul>
+		</div>
 	</footer>
 </body>
 

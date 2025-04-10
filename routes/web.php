@@ -10,12 +10,12 @@ Route::get('posts', function () {
 	return view('posts');
 });
 
-Route::get('post', function () {
+Route::get('post/{id}', function () {
 	return view('post');
 });
 
 Route::get('login', function () {
-	dd('Login page');
+	return view('login');
 });
 
 Route::get('cadastro', function () {
