@@ -72,7 +72,7 @@
 				<img src="https://media.gettyimages.com/id/1410538853/pt/foto/young-man-in-the-public-park.jpg?s=612x612&w=gi&k=20&c=F2rYTImwWNoeMXiH71vEVoTF2nQKLAx9LNgIWa6o1fM=" alt="Foto do autor" class="w-20 rounded-full aspect-square object-cover">
 			</div>
 
-			<div class="w-[75%] mx-auto text-sm font-medium text-justify">
+			<div class="w-[75%] mx-auto text-sm font-medium">
 				<p class="mb-5 text-sm/5.5">Olá, pessoal! </p>
 				<p class="mb-5 text-sm/5.5">Sou André, autor do [nome do blog]. Sou um amante da Palavra do Senhor, de tecnologia e esportes (sejam eles físicos ou eletrônicos). Espero que o meu conteúdo contenha alguma relevância para os senhores leitores, e seja edificante espiritualmente.</p>
 				<p class="mb-5 text-sm/5.5">Bom proveito!</p>

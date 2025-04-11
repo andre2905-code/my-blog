@@ -15,29 +15,31 @@
 
 		<div class="flex justify-between w-[60%] gap-20">
 
-			<div class="w-1/2 flex flex-col gap-8 justify-center">
-				<span class="text-6xl font-bold">Seja bem vindo de volta</span>
-				<p class="text-2xl">É um prazer te receber de volta</p>
+			<div class="w-1/2 flex flex-col gap-8">
+				<h1 class="text-6xl font-bold">Seja bem vindo de volta!</h1>
+				<p class="text-2xl">“There is no greater agony than bearing an untold story inside you.”</p>
+				<p>~ Maya Angelou</p>
 			</div>
 
 			<form action="" class="w-[40%] flex flex-col gap-7">
 
-				<h1 class="text-4xl font-bold text-center text-white">Entrar</h1>
+				<h2 class="text-4xl font-bold text-center text-white">Entrar</h2>
 
 				<div class="w-full flex flex-col gap-2">
 					<label for="email">Email</label>
-					<input class="text-black border-b border-black p-1 rounded-sm" type="email" name="email" id="email">
+					<input class="text-black text-sm py-2 px-2 rounded-sm h-8" type="email" name="email" id="email">
 				</div>
 
 				<div class="w-full flex flex-col gap-2">
 					<label for="password">Senha</label>
-					<input class="text-black border-b border-black p-1 rounded-sm" type="password" name="password" id="password">
+					<input class="text-black text-sm py-2 px-2 rounded-sm h-8" type="password" name="password" id="password">
+					<a href="" class="underline text-sm hover:text-orange-200">Esqueceu sua senha?</a>
 				</div>
 
-				<button class="bg-orange-900 text-white w-fit py-1 px-6 font-bold rounded-sm">Entrar</button>
+				<button class="bg-brown-900 text-white w-fit py-[6px] px-6 font-bold rounded-sm">Entrar</button>
 
-				<a href="" class="underline text-sm hover:text-blue-300">Esqueceu sua senha?</a>
-				
+				<a href="/cadastro" class="underline text-sm hover:text-orange-200">Ainda não tem uma conta? Registre-se</a>
+
 			</form>
 
 		</div>

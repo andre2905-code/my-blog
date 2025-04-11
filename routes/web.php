@@ -19,5 +19,5 @@ Route::get('login', function () {
 });
 
 Route::get('cadastro', function () {
-	dd('Register page');
+	return view('register');
 });
