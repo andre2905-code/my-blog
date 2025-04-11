@@ -12,7 +12,7 @@
 		<section class="w-[70%]">
 
 			<div class="mb-8">
-				<h2 class="text-3xl font-bold text-[#573C27]">Posts mais recentes</h2>
+				<h2 class="text-3xl font-bold text-brown-900">Posts mais recentes</h2>
 			</div>
 
 			@for ($i = 0; $i < 6; $i++)

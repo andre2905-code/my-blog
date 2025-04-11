@@ -13,6 +13,8 @@
 	<link rel="preconnect" href="https://fonts.bunny.net">
 	<link href="https://fonts.bunny.net/css?family=instrument-sans:400,500,600" rel="stylesheet" />
 
+	<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
 	<title #heading>Blog do André</title>
 
 	@vite(['resources/js/app.js', 'resources/css/app.css'])
@@ -22,14 +24,14 @@
 
 	{{-- Header --}}
 	<header class="flex justify-between px-60 py-3 items-center">
-		<div class="flex items-center justify-start min-w-40">
+		<a href="/" class="flex items-center justify-start min-w-40">
 			LOGO
-		</div>
+		</a>
 		<nav class="flex">
 			<x-nav-link href="/" :active="request()->is('/')">Home</x-nav-link>
 			<x-nav-link href="/posts" :active="request()->is('posts')">Posts</x-nav-link>
-			<x-nav-link href="/tecnologia" :active="request()->is('Tecnologia')">Tecnologia</x-nav-link>
-			<x-nav-link href="/lifestyle" :active="request()->is('lifestyle')">Lifestyle</x-nav-link>
+			<x-nav-link href="/posts/tecnologia" :active="request()->is('posts/tecnologia')">Tecnologia</x-nav-link>
+			<x-nav-link href="/lifestyle" :active="request()->is('posts/lifestyle')">Lifestyle</x-nav-link>
 			<x-nav-link href="/sobre" :active="request()->is('sobre')">Sobre</x-nav-link>
 		</nav>
 		<div class="flex min-w-40">

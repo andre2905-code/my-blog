@@ -21,3 +21,7 @@ Route::get('login', function () {
 Route::get('cadastro', function () {
 	return view('register');
 });
+
+Route::get('posts/tecnologia', function () {
+	return view('categories.technologies');
+});
