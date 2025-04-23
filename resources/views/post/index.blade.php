@@ -2,7 +2,7 @@
 
 	{{-- Presentation section --}}
 	<div class="flex flex-col justify-center gap-5">
-		<img src="https://placehold.co/1920x600" alt="">
+		<img src="https://picsum.photos/seed/picsum/1920/600" alt="">
 	</div>
 
 	{{-- Main section of the home page --}}
@@ -19,7 +19,7 @@
 
 				<article class="flex flex-col gap-2 mb-[66px]">
 					<div>
-						<img src="https://placehold.co/500x220" alt="Imagem do post" class="w-full">
+						<img src="https://picsum.photos/seed/{{ rand(0, 100000) }}/500/220" alt="Imagem do post" class="w-full">
 					</div>
 
 					<div class="">

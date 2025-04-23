@@ -10,7 +10,7 @@
 			@for ($i = 0; $i < 12; $i++)
 				<article class="flex flex-col gap-2">
 						<div>
-							<img src="https://placehold.co/500x220" alt="Imagem do post" class="w-full">
+							<img src="https://picsum.photos/seed/{{ rand(0, 10000) }}/500/220" alt="Imagem do post" class="w-full">
 						</div>
 						<div class="">
 							<a href="post/{{ $i }}" class="hover:text-brown-700">

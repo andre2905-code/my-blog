@@ -35,8 +35,19 @@
 			<x-nav-link href="/sobre" :active="request()->is('sobre')">Sobre</x-nav-link>
 		</nav>
 		<div class="flex min-w-40">
-			<x-nav-link href="login" :active="request()->is('login')">Entrar</x-nav-link>
-			<x-nav-link href="cadastro" :active="request()->is('cadastro')">Cadastrar</x-nav-link>
+			@auth
+				<form action="/logout" method="POST">
+					@csrf
+					@method("DELETE")
+
+					<button class="cursor-pointer">Logout</button>
+				</form>
+			@endauth
+
+			@guest
+				<x-nav-link href="login" :active="request()->is('login')">Entrar</x-nav-link>
+				<x-nav-link href="cadastro" :active="request()->is('cadastro')">Cadastrar</x-nav-link>
+			@endguest
 		</div>
 	</header>
 

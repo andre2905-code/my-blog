@@ -7,7 +7,7 @@
 	<meta http-equiv="X-UA-Compatible" content="ie=edge">
 
 	<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-	
+
 	<title>Login - [Blog do andre]</title>
 	@vite(['resources/js/app.js', 'resources/css/app.css'])
 </head>
@@ -24,7 +24,9 @@
 				<p>~ Maya Angelou</p>
 			</div>
 
-			<form action="" class="w-[40%] flex flex-col gap-7">
+			<form method="POST" action="/login" class="w-[40%] flex flex-col gap-7">
+				@csrf
+				@method("POST")
 
 				<h2 class="text-4xl font-bold text-center text-white">Entrar</h2>
 
