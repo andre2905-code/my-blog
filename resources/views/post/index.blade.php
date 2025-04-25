@@ -49,9 +49,6 @@
 					</div>
 				</article>
 			@endforeach
-
-
-
 		</section>
 
 		{{-- Aside section --}}
