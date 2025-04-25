@@ -40,7 +40,7 @@
 					@csrf
 					@method("DELETE")
 
-					<button class="cursor-pointer">Logout</button>
+					<button class="cursor-pointer">Sair</button>
 				</form>
 			@endauth
 

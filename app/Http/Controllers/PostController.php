@@ -9,7 +9,8 @@ class PostController extends Controller
 {
 	public function index()
 	{
-		$posts = Post::latest();
+		$posts = Post::latest()->take(5)->get();
+
 		return view('post.index', [
 			'posts' => $posts,
 		]);

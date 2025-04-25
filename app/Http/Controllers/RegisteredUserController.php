@@ -19,8 +19,11 @@ class RegisteredUserController extends Controller
 		$attributes = $request->validate([
 			'name' => ['required'],
 			'email' => ['required', 'email', 'unique:users,email'],
-			'password' => ['required', Password::min(6)]
+			'password' => ['required', Password::min(6)],
+			// 'image' => ['required']
 		]);
+
+		// dd($attributes);
 
 		$user = User::create($attributes);
 

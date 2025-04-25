@@ -18,10 +18,11 @@ class PostFactory extends Factory
 	public function definition(): array
 	{
 		return [
-			'user_id' => User::factory(),
-			'title' => fake()->title,
+			'user_id' => 1,
+			'title' => fake()->sentence(6, true),
 			'content' => fake()->text(),
 			'description' => fake()->text(255),
+			'image' => 'https://picsum.photos/seed/' . rand(0, 100000) . '/500/220',
 			'likes' => fake()->numberBetween(0, 100000)
 		];
 	}
