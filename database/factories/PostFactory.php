@@ -2,6 +2,7 @@
 
 namespace Database\Factories;
 
+use App\Models\Category;
 use App\Models\User;
 use Illuminate\Database\Eloquent\Factories\Factory;
 
@@ -19,6 +20,7 @@ class PostFactory extends Factory
 	{
 		return [
 			'user_id' => 1,
+			'category_id' => Category::factory(),
 			'title' => fake()->sentence(6, true),
 			'content' => fake()->text(),
 			'description' => fake()->text(255),

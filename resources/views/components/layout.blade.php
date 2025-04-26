@@ -28,10 +28,14 @@
 			LOGO
 		</a>
 		<nav class="flex">
-			<x-nav-link href="/" :active="request()->is('/')">Home</x-nav-link>
 			<x-nav-link href="/posts" :active="request()->is('posts')">Posts</x-nav-link>
-			<x-nav-link href="/posts/tecnologia" :active="request()->is('posts/tecnologia')">Tecnologia</x-nav-link>
-			<x-nav-link href="/lifestyle" :active="request()->is('posts/lifestyle')">Lifestyle</x-nav-link>
+
+			@foreach ($categories as $category)
+				<x-nav-link href="/posts/{{ $category->slug }}" :active="request()->is('{{ $category->slug }}')">{{ $category->title }}</x-nav-link>
+			@endforeach
+
+			{{--<x-nav-link href="/posts/tecnologia" :active="request()->is('posts/tecnologia')">Tecnologia</x-nav-link>
+			<x-nav-link href="/lifestyle" :active="request()->is('posts/lifestyle')">Lifestyle</x-nav-link> --}}
 			<x-nav-link href="/sobre" :active="request()->is('sobre')">Sobre</x-nav-link>
 		</nav>
 		<div class="flex min-w-40">
