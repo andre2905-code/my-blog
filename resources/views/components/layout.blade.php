@@ -23,11 +23,11 @@
 <body>
 
 	{{-- Header --}}
-	<header class="flex justify-between px-60 py-3 items-center">
-		<a href="/" class="flex items-center justify-start min-w-40">
+	<header class="flex justify-between px-60 py-6 items-center">
+		<a href="/" class="flex items-center justify-start  border">
 			LOGO
 		</a>
-		<nav class="flex">
+		<nav class="flex gap-6">
 			<x-nav-link href="/posts" :active="request()->is('posts')">Posts</x-nav-link>
 
 			@foreach ($categories as $category)
@@ -38,7 +38,7 @@
 			<x-nav-link href="/lifestyle" :active="request()->is('posts/lifestyle')">Lifestyle</x-nav-link> --}}
 			<x-nav-link href="/sobre" :active="request()->is('sobre')">Sobre</x-nav-link>
 		</nav>
-		<div class="flex min-w-40">
+		<div class="flex justify-end border gap-6">
 			@auth
 				<form action="/logout" method="POST">
 					@csrf
@@ -49,8 +49,8 @@
 			@endauth
 
 			@guest
-				<x-nav-link href="login" :active="request()->is('login')">Entrar</x-nav-link>
-				<x-nav-link href="cadastro" :active="request()->is('cadastro')">Cadastrar</x-nav-link>
+				<x-nav-link href="/login" :active="request()->is('login')">Entrar</x-nav-link>
+				<x-nav-link href="/cadastro" :active="request()->is('cadastro')">Cadastrar</x-nav-link>
 			@endguest
 		</div>
 	</header>

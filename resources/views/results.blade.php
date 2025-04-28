@@ -1,8 +1,14 @@
 <x-layout>
-	<h1>Results for {{ $category->title }}</h1>
+	{{-- <h1>Results for {{ $category->title }}</h1> --}}
 
-	@foreach ($posts as $post)
-		<p>{{ $post->title }}</p>
+	<section class="mx-60 my-10 space-y-10">
+		<x-page-heading>{{ $category->title }}</x-page-heading>
 
-	@endforeach
+		<div class="grid grid-cols-3 gap-20">
+			@foreach ($posts as $post)
+				<x-post-listing-card :$post />
+			@endforeach
+		</div>
+	</section>
+
 </x-layout>

@@ -12,42 +12,11 @@
 		<section class="w-[70%]">
 
 			<div class="mb-8">
-				<h2 class="text-3xl font-bold text-brown-900">Posts mais recentes</h2>
+				<x-page-heading>Postagens mais recentes</x-page-heading>
 			</div>
 
 			@foreach ($posts as $post)
-				<article class="flex flex-col gap-2 mb-[66px]">
-					<div>
-						{{-- https://picsum.photos/seed/{{ rand(0, 100000) }}/500/220 --}}
-						<img src="{{ $post->image }}" alt="Imagem do post" class="w-full">
-					</div>
-
-					<div class="">
-						<a href="post/{{ $post->id }}">
-							<h3 class="text-2xl my-4 font-medium">{{ $post->title }}</h3>
-							<p class="h-24 overflow-hidden text-ellipsis mb-2">{!! $post->description !!}</p>
-						</a>
-
-						<hr />
-
-						<div class="flex justify-between mt-2.5">
-							<div class="flex ">
-								<div>
-									<p class="font-medium">{{ $post->user->name }}</p>
-									<small>{{ date($post->created_at) }}</small>
-								</div>
-							</div>
-							<div class="flex justify-end gap-6">
-								<div class="flex items-start gap-1">
-									<small>{{ $post->likes }} curtidas</small>
-								</div>
-								<div class="flex items-start gap-1">
-									<small>{{ $post->likes }} Comentários</small>
-								</div>
-							</div>
-						</div>
-					</div>
-				</article>
+				<x-recent-post-card :$post />
 			@endforeach
 		</section>
 
