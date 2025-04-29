@@ -14,6 +14,7 @@ return new class extends Migration {
 	{
 		Schema::create('posts', function (Blueprint $table) {
 			$table->id();
+			$table->string('slug')->unique();
 			$table->foreignIdFor(User::class)->constrained()->cascadeOnDelete();
 			$table->foreignIdFor(Category::class)->constrained()->cascadeOnDelete();
 			$table->string('title');

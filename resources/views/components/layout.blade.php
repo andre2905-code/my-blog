@@ -24,21 +24,21 @@
 
 	{{-- Header --}}
 	<header class="flex justify-between px-60 py-6 items-center">
-		<a href="/" class="flex items-center justify-start  border">
+		<a href="/" class="flex items-center justify-start">
 			LOGO
 		</a>
 		<nav class="flex gap-6">
 			<x-nav-link href="/posts" :active="request()->is('posts')">Posts</x-nav-link>
 
 			@foreach ($categories as $category)
-				<x-nav-link href="/posts/{{ $category->slug }}" :active="request()->is('{{ $category->slug }}')">{{ $category->title }}</x-nav-link>
+				<x-nav-link href="/categories/{{ $category->slug }}" :active="request()->is('{{ $category->slug }}')">{{ $category->title }}</x-nav-link>
 			@endforeach
 
 			{{--<x-nav-link href="/posts/tecnologia" :active="request()->is('posts/tecnologia')">Tecnologia</x-nav-link>
 			<x-nav-link href="/lifestyle" :active="request()->is('posts/lifestyle')">Lifestyle</x-nav-link> --}}
 			<x-nav-link href="/sobre" :active="request()->is('sobre')">Sobre</x-nav-link>
 		</nav>
-		<div class="flex justify-end border gap-6">
+		<div class="flex justify-end gap-6">
 			@auth
 				<form action="/logout" method="POST">
 					@csrf

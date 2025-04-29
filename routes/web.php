@@ -22,5 +22,6 @@ Route::middleware('auth')->group(function () {
 	Route::delete('/logout', [SessionController::class, 'destroy']);
 });
 
-Route::get('posts/{slug}', [CategoryController::class, 'show']);
+Route::get('/categories/{slug}', [CategoryController::class, 'show']);
 
+Route::get('/posts/{slug}', [PostController::class, 'show']);

@@ -4,7 +4,7 @@
 	<x-image :$post />
 
 	<div>
-		<a href="post/{{ $post->id }}">
+		<a href="/posts/{{ $post->slug }}">
 			<h3 class="text-2xl my-4 font-medium">{{ $post->title }}</h3>
 			<p class="h-24 overflow-hidden text-ellipsis mb-2">{!! $post->description !!}</p>
 		</a>

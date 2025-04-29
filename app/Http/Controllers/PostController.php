@@ -17,4 +17,14 @@ class PostController extends Controller
 			'categories' => Category::all()
 		]);
 	}
+
+	public function show($slug) {
+		$post = Post::where('slug', $slug)->firstOrFail();
+
+		// dd($post);
+
+		return view('post.details', [
+			'post' => $post
+		]);
+	}
 }

@@ -1,7 +1,3 @@
 @props(['post'])
 
-	<img
-		class="w-full"
-		src="{{ $post->image }}"
-		alt="Imagem do post"
-	/>
+<img class="w-full my-8" src="{{ $post->image }}" alt="Imagem do post" />

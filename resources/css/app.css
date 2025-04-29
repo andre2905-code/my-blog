@@ -11,6 +11,8 @@
 
 h1, h2, h3, h4, h5 {
 	font-family: "Montserrat", sans-serif;
+	font-weight: bold !important;
+
 }
 
 #login-page-main {
@@ -18,4 +20,18 @@ h1, h2, h3, h4, h5 {
 			url('../images/mountainous-landscape-2402590_1280.jpg');
 	background-repeat: no-repeat;
 	background-size: cover;
+}
+
+@layer base {
+	h2 {
+		@apply text-2xl;
+	}
+
+	blockquote {
+		@apply italic ml-6 pl-4 border-l-4 border-gray-300;
+	}
+
+	li {
+		@apply list-disc list-inside;
+	}
 }

@@ -1,12 +1,12 @@
 @props(['post'])
 
-<article class="flex flex-col gap-2 mb-[66px]">
+<article class="flex flex-col gap-2">
 	<x-image :$post />
 
-	<div>
-		<a href="post/{{ $post->id }}" class="hover:text-brown-700">
+	<div class="flex flex-col h-full">
+		<a href="/posts/{{ $post->slug }}" class="hover:text-brown-700 mb-auto">
 			<h3 class="text-2xl my-4 font-medium">{{ $post->title }}</h3>
-			<p class="h-24 overflow-hidden text-ellipsis mb-2">{!! $post->description !!}</p>
+			<p class="h-24 overflow-hidden text-ellipsis mb-auto">{!! $post->description !!}</p>
 		</a>
 
 		<hr />
