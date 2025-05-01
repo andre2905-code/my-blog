@@ -14,17 +14,20 @@ class PostController extends Controller
 
 		return view('post.index', [
 			'posts' => $posts,
-			'categories' => Category::all()
+			'categories' => Category::all(),
 		]);
 	}
 
 	public function show($slug) {
 		$post = Post::where('slug', $slug)->firstOrFail();
+		$relatedPosts = $post->where('category_id', $post->category_id)
+			->where('id', '!=', $post->id)
+			->latest()
+			->take(5)
+			->get();
 
 		// dd($post);
 
-		return view('post.details', [
-			'post' => $post
-		]);
+		return view('post.details', compact('post', 'relatedPosts'));
 	}
 }
