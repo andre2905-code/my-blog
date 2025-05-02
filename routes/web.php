@@ -4,8 +4,6 @@ use App\Http\Controllers\CategoryController;
 use App\Http\Controllers\PostController;
 use App\Http\Controllers\RegisteredUserController;
 use App\Http\Controllers\SessionController;
-use App\Models\Post;
-use Illuminate\Contracts\Queue\Job;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', [PostController::class, 'index']);

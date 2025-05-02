@@ -20,14 +20,17 @@ class PostController extends Controller
 
 	public function show($slug) {
 		$post = Post::where('slug', $slug)->firstOrFail();
+
 		$relatedPosts = $post->where('category_id', $post->category_id)
 			->where('id', '!=', $post->id)
 			->latest()
 			->take(5)
 			->get();
 
+		$comments = $post->comments;
+
 		// dd($post);
 
-		return view('post.details', compact('post', 'relatedPosts'));
+		return view('post.details', compact('post', 'relatedPosts', 'comments'));
 	}
 }

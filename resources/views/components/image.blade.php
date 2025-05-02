@@ -8,7 +8,7 @@
 	}
 
 	if ($size === 'large') {
-		$class = 'w-full my-6';
+		$class = 'w-full my-2';
 	}
 @endphp
 

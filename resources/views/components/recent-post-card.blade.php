@@ -1,6 +1,6 @@
 @props(['post'])
 
-<article class="flex flex-col gap-2 mb-[66px]">
+<article class="flex flex-col gap-2 mb-11 h-fit">
 	<x-image :$post />
 
 	<div>
