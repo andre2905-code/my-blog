@@ -11,7 +11,7 @@
 @endphp
 
 <article class="flex flex-col gap-2">
-	<x-image :$post size="{{ $size }}" />
+	<x-site.image :$post size="{{ $size }}" />
 
 	<div class="flex flex-col h-full">
 		<a href="/posts/{{ $post->slug }}" class="hover:text-brown-700 mb-auto">

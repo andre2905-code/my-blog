@@ -10,7 +10,7 @@ class SessionController extends Controller
 {
 	public function create()
 	{
-		return view('auth.login');
+		return view('site.auth.login');
 	}
 	public function store(Request $request)
 	{

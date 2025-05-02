@@ -1,4 +1,4 @@
-<x-layout>
+<x-site.layout>
 
 	{{-- Presentation section --}}
 	<div class="flex flex-col justify-center gap-5">
@@ -12,11 +12,11 @@
 		<section class="w-[70%]">
 
 			<div class="mb-8">
-				<x-page-heading>Postagens mais recentes</x-page-heading>
+				<x-site.page-heading>Postagens mais recentes</x-site.page-heading>
 			</div>
 
 			@foreach ($posts as $post)
-				<x-recent-post-card :$post />
+				<x-site.recent-post-card :$post />
 			@endforeach
 		</section>
 

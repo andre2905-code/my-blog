@@ -1,15 +1,15 @@
-<x-layout>
+<x-site.layout>
 	<div class="mx-60 my-10 flex justify-between">
 		<section class="w-[70%]">
 			<article >
-				<x-page-heading>{{ $post->title }}</x-page-heading>
-				<x-image :$post size="large" />
+				<x-site.page-heading>{{ $post->title }}</x-site.page-heading>
+				<x-site.image :$post size="large" />
 				<div class="space-y-4">{!! $post->content !!}</div>
 				<hr class="my-10" />
 			</article>
 
 			<section>
-				<x-page-heading>Deixe seu comentário</x-page-heading>
+				<x-site.page-heading>Deixe seu comentário</x-site.page-heading>
 
 				<form action="/posts/{{ $post->slug }}" method="POST" class="my-4 space-y-3">
 					<div>
@@ -48,7 +48,7 @@
 			<h2 class="text-2xl">Postagens relacionadas</h2>
 			@foreach ($relatedPosts as $post)
 				<div class="w-60">
-					<x-related-post-card :$post size="small" />
+					<x-site.related-post-card :$post size="small" />
 				</div>
 			@endforeach
 		</aside>

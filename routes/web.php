@@ -23,3 +23,7 @@ Route::middleware('auth')->group(function () {
 Route::get('/categories/{slug}', [CategoryController::class, 'show']);
 
 Route::get('/posts/{slug}', [PostController::class, 'show']);
+
+Route::get('/sistema', function () {
+	return view('admin.dashboard');
+});

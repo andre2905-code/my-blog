@@ -28,15 +28,15 @@
 			LOGO
 		</a>
 		<nav class="flex gap-6">
-			<x-nav-link href="/posts" :active="request()->is('posts')">Posts</x-nav-link>
+			<x-site.nav-link href="/posts" :active="request()->is('posts')">Posts</x-site.nav-link>
 
 			@foreach ($categories as $category)
-				<x-nav-link href="/categories/{{ $category->slug }}" :active="request()->is('{{ $category->slug }}')">{{ $category->title }}</x-nav-link>
+				<x-site.nav-link href="/categories/{{ $category->slug }}" :active="request()->is('{{ $category->slug }}')">{{ $category->title }}</x-site.nav-link>
 			@endforeach
 
-			{{--<x-nav-link href="/posts/tecnologia" :active="request()->is('posts/tecnologia')">Tecnologia</x-nav-link>
-			<x-nav-link href="/lifestyle" :active="request()->is('posts/lifestyle')">Lifestyle</x-nav-link> --}}
-			<x-nav-link href="/sobre" :active="request()->is('sobre')">Sobre</x-nav-link>
+			{{--<x-site.nav-link href="/posts/tecnologia" :active="request()->is('posts/tecnologia')">Tecnologia</x-site.nav-link>
+			<x-site.nav-link href="/lifestyle" :active="request()->is('posts/lifestyle')">Lifestyle</x-site.nav-link> --}}
+			<x-site.nav-link href="/sobre" :active="request()->is('sobre')">Sobre</x-site.nav-link>
 		</nav>
 		<div class="flex justify-end gap-6">
 			@auth
@@ -49,8 +49,8 @@
 			@endauth
 
 			@guest
-				<x-nav-link href="/login" :active="request()->is('login')">Entrar</x-nav-link>
-				<x-nav-link href="/cadastro" :active="request()->is('cadastro')">Cadastrar</x-nav-link>
+				<x-site.nav-link href="/login" :active="request()->is('login')">Entrar</x-site.nav-link>
+				<x-site.nav-link href="/cadastro" :active="request()->is('cadastro')">Cadastrar</x-site.nav-link>
 			@endguest
 		</div>
 	</header>
@@ -63,16 +63,16 @@
 		<div>
 			<ul>
 				<li>
-					<x-nav-link  href="/posts">Posts</x-nav-link>
+					<x-site.nav-link  href="/posts">Posts</x-site.nav-link>
 				</li>
 				<li>
-					<x-nav-link href="/tecnologia">Tecnologia</x-nav-link>
+					<x-site.nav-link href="/tecnologia">Tecnologia</x-site.nav-link>
 				</li>
 				<li>
-					<x-nav-link href="/lifestyle">Lifestyle</x-nav-link>
+					<x-site.nav-link href="/lifestyle">Lifestyle</x-site.nav-link>
 				</li>
 				<li>
-					<x-nav-link href="/sobre">Sobre</x-nav-link>
+					<x-site.nav-link href="/sobre">Sobre</x-site.nav-link>
 				</li>
 			</ul>
 		</div>

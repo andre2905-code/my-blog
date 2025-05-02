@@ -12,7 +12,7 @@ class PostController extends Controller
 	{
 		$posts = Post::latest()->take(5)->get();
 
-		return view('post.index', [
+		return view('site.post.index', [
 			'posts' => $posts,
 			'categories' => Category::all(),
 		]);
@@ -31,6 +31,6 @@ class PostController extends Controller
 
 		// dd($post);
 
-		return view('post.details', compact('post', 'relatedPosts', 'comments'));
+		return view('site.post.details', compact('post', 'relatedPosts', 'comments'));
 	}
 }

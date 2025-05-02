@@ -2,7 +2,7 @@
 
 <article class="flex flex-col gap-2">
 	<a href="/posts/{{ $post->slug }}" class="hover:text-brown-700 mb-auto">
-		<x-image :$post size="small" />
+		<x-site.image :$post size="small" />
 
 		<div class="flex flex-col h-full">
 			<h3 class="text-lg font-medium">{{ $post->title }}</h3>

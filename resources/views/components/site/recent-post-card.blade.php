@@ -1,7 +1,7 @@
 @props(['post'])
 
 <article class="flex flex-col gap-2 mb-11 h-fit">
-	<x-image :$post />
+	<x-site.image :$post />
 
 	<div>
 		<a href="/posts/{{ $post->slug }}">

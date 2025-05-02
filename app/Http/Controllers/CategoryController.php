@@ -18,6 +18,6 @@ class CategoryController extends Controller
 
 		// dd($posts);
 
-		return view('results', compact('category', 'posts'));
+		return view('site.results', compact('category', 'posts'));
 	}
 }
