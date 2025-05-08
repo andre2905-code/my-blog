@@ -24,6 +24,10 @@ Route::get('/categories/{slug}', [CategoryController::class, 'show']);
 
 Route::get('/posts/{slug}', [PostController::class, 'show']);
 
+// Painel de administrador
 Route::get('/sistema', function () {
 	return view('admin.dashboard');
 });
+
+Route::get('/sistema/posts', [PostController::class, 'list']);
+Route::get('/sistema/posts/categorias', [CategoryController::class, 'list']);

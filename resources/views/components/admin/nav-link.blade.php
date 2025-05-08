@@ -8,4 +8,4 @@
 	}
 @endphp
 
-<a {{ $attributes }} class="{{ $class }} rounded-md  text-sm font-medium hover:text-brown-900 transition-colors">{{ $slot }}</a>
+<a {{ $attributes }} class="{{ $class }} rounded-md text-sm font-medium hover:text-brown-900 transition-colors flex items-center">{{ $slot }}</a>

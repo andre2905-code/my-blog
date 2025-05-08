@@ -8,6 +8,8 @@
 		integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
 		crossorigin="anonymous" referrerpolicy="no-referrer" />
 	<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+	<link rel="stylesheet" type="text/css"
+		href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/bold/style.css" />
 
 	<title>Sistema - Meu Blog</title>
 
@@ -27,8 +29,8 @@
 					{{-- Dashboard --}}
 					<li class="list-none">
 						<span>
-							<x-admin.nav-link href="/sistema" :active="request()->is('/sistema')">
-								<i class="fa fa-layer-group text-sm w-5 mr-3"></i>
+							<x-admin.nav-link href="/sistema">
+								<i class="ph-bold ph-stack text-lg w-5 mr-3"></i>
 								<span>Dashboard</span>
 							</x-admin.nav-link>
 						</span>
@@ -37,9 +39,9 @@
 					{{-- Postagens --}}
 					<li class="list-none">
 						<span class="hover:text-brown-900 cursor-pointer transition-colors flex items-center py-2" id="nav-item">
-							<i class="fa fa-feather text-sm w-5 mr-3"></i>
+							<i class="ph-bold ph-pencil-simple-line text-lg w-5 mr-3"></i>
 							<span>Postagens</span>
-							<i class="fa fa-chevron-right text-[10px] ml-auto transition-all"></i>
+							<i class="ph-bold ph-caret-right text-[14px] ml-auto transition-all"></i>
 						</span>
 
 						<ul class="ml-5 pl-5 relative h-0 transition-all border-l border-gray-200" id="drop-down">
@@ -66,11 +68,21 @@
 						</ul>
 					</li>
 
+					{{-- Usuários --}}
+					<li class="list-none">
+						<span>
+							<x-admin.nav-link href="/sistema">
+								<i class="ph-bold ph-users text-lg w-5 mr-3"></i>
+								<span>Usuários</span>
+							</x-admin.nav-link>
+						</span>
+					</li>
+
 					{{-- Administradores --}}
 					<li class="list-none">
 						<span>
 							<x-admin.nav-link href="/sistema/administradores">
-								<i class="fa fa-user-lock w-5 mr-3"></i>
+								<i class="ph-bold ph-user text-lg w-5 mr-3"></i>
 								<span>Administradores</span>
 							</x-admin.nav-link>
 						</span>
@@ -79,8 +91,8 @@
 			</nav>
 		</header>
 
-		<div class="bg-gray-100 w-full h-screen">
-			<main class="p-8  mx-auto relative left-[128px]" style="width: calc(100% - 256px); max-width: 1300px;">{{ $slot }}</main>
+		<div class="bg-gray-100 w-full h-full min-h-screen">
+			<main class="p-8 mx-auto relative left-[128px]" style="width: calc(100% - 256px); max-width: 1300px;">{{ $slot }}</main>
 		</div>
 	</div>
 </body>

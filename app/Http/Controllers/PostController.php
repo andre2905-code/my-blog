@@ -33,4 +33,10 @@ class PostController extends Controller
 
 		return view('site.post.details', compact('post', 'relatedPosts', 'comments'));
 	}
+
+	// Para o painel de administrador
+	public function list() {
+		$posts = Post::all();
+		return view('admin.posts.posts-listing', compact('posts'));
+	}
 }

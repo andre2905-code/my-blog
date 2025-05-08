@@ -2,7 +2,7 @@ import './bootstrap';
 
 const nav_item = document.querySelectorAll('span#nav-item');
 const drop_down = document.querySelectorAll('ul#drop-down');
-const chevron = document.querySelectorAll("i.fa-chevron-right");
+const chevron = document.querySelectorAll("i.ph-caret-right");
 
 nav_item.forEach((item, i) => {
 	item.addEventListener('click', () => {

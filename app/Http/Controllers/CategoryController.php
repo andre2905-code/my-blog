@@ -20,4 +20,10 @@ class CategoryController extends Controller
 
 		return view('site.results', compact('category', 'posts'));
 	}
+
+	public function list() {
+		$categories = Category::all();
+
+		return view('admin.posts.categories', compact('categories'));
+	}
 }
