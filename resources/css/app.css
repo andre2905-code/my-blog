@@ -9,7 +9,11 @@
 	font-family: "Open Sans", sans-serif;
 }
 
-h1, h2, h3, h4, h5 {
+h1,
+h2,
+h3,
+h4,
+h5 {
 	font-family: "Montserrat", sans-serif;
 	font-weight: bold !important;
 
@@ -17,7 +21,7 @@ h1, h2, h3, h4, h5 {
 
 #login-page-main {
 	background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.2)),
-			url('../images/mountainous-landscape-2402590_1280.jpg');
+		url('../images/mountainous-landscape-2402590_1280.jpg');
 	background-repeat: no-repeat;
 	background-size: cover;
 }
@@ -27,6 +31,14 @@ h1, h2, h3, h4, h5 {
 		@apply text-2xl;
 	}
 
+	h3 {
+		@apply text-xl;
+	}
+
+	h4 {
+		@apply text-lg
+	}
+
 	blockquote {
 		@apply italic ml-6 pl-4 border-l-4 border-gray-300;
 	}
@@ -34,4 +46,9 @@ h1, h2, h3, h4, h5 {
 	li {
 		@apply list-disc list-inside;
 	}
+}
+
+/* Sistema */
+#drop-down {
+	overflow-y: hidden;
 }
