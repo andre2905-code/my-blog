@@ -31,4 +31,11 @@ class RegisteredUserController extends Controller
 
 		return redirect('/');
 	}
+
+	public function show()
+	{
+		$users = User::all();
+
+		return view('users.common-users-listing', compact('users'));
+	}
 }

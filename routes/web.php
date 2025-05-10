@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\CategoryController;
+use App\Http\Controllers\CommentController;
 use App\Http\Controllers\PostController;
 use App\Http\Controllers\RegisteredUserController;
 use App\Http\Controllers\SessionController;
@@ -31,3 +32,5 @@ Route::get('/sistema', function () {
 
 Route::get('/sistema/posts', [PostController::class, 'list']);
 Route::get('/sistema/posts/categorias', [CategoryController::class, 'list']);
+Route::get('/sistema/posts/comentarios', [CommentController::class, 'show']);
+Route::get('/sistema/usuarios', [RegisteredUserController::class, 'show']);

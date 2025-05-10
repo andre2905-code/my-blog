@@ -27,8 +27,8 @@
 				<ul class="space-y-2">
 
 					{{-- Dashboard --}}
-					<li class="list-none">
-						<span>
+					<li class="list-none border-b-2 pb-2">
+						<span class="">
 							<x-admin.nav-link href="/sistema">
 								<i class="ph-bold ph-stack text-lg w-5 mr-3"></i>
 								<span>Dashboard</span>
@@ -37,8 +37,8 @@
 					</li>
 
 					{{-- Postagens --}}
-					<li class="list-none">
-						<span class="hover:text-brown-900 cursor-pointer transition-colors flex items-center py-2" id="nav-item">
+					<li class="list-none border-b">
+						<span class="hover:text-brown-900 cursor-pointer transition-colors flex items-center pb-2 text-base border-b" id="nav-item">
 							<i class="ph-bold ph-pencil-simple-line text-lg w-5 mr-3"></i>
 							<span>Postagens</span>
 							<i class="ph-bold ph-caret-right text-[14px] ml-auto transition-all"></i>
@@ -69,9 +69,9 @@
 					</li>
 
 					{{-- Usuários --}}
-					<li class="list-none">
+					<li class="list-none border-b-2 pb-2">
 						<span>
-							<x-admin.nav-link href="/sistema">
+							<x-admin.nav-link href="/sistema/usuarios">
 								<i class="ph-bold ph-users text-lg w-5 mr-3"></i>
 								<span>Usuários</span>
 							</x-admin.nav-link>
