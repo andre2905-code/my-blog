@@ -1,10 +1,8 @@
 <x-admin.layout>
-	<x-site.page-heading>Categorias</x-site.page-heading>
+	<x-admin.page-heading>Categorias</x-admin.page-heading>
 
 	<section class="bg-white my-6 p-8 rounded-sm">
-		<div class="pb-2">
-			<a href="/sistema/posts/categorias/criar" class="text-white bg-brown-900 px-4 py-3 rounded">Criar categoria</a>
-		</div>
+		<x-admin.button-create>Criar categoria</x-admin.button-create>
 
 		<div class="my-4">
 			<div class="flex justify-between border-b mb-2 py-2">

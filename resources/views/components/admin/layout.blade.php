@@ -10,7 +10,6 @@
 	<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
 	<link rel="stylesheet" type="text/css"
 		href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/bold/style.css" />
-
 	<title>Sistema - Meu Blog</title>
 
 	@vite(['resources/js/app.js', 'resources/css/app.css'])
@@ -19,7 +18,7 @@
 
 <body class="text-sm">
 	<div class="flex">
-		<header class="w-64 fixed h-screen p-5 bg-white">
+		<header class="w-64 fixed h-screen p-5 bg-brown-900 text-white">
 			<div class="mb-5">Logo</div>
 
 			{{-- Menu de navegação --}}
@@ -27,72 +26,59 @@
 				<ul class="space-y-2">
 
 					{{-- Dashboard --}}
-					<li class="list-none border-b-2 pb-2">
-						<span class="">
-							<x-admin.nav-link href="/sistema">
-								<i class="ph-bold ph-stack text-lg w-5 mr-3"></i>
-								<span>Dashboard</span>
-							</x-admin.nav-link>
-						</span>
+					<li class="list-none">
+						<x-admin.nav-link href="/sistema" :active="request()->is('sistema')">
+							<i class="ph-bold ph-stack text-lg w-5 mr-3"></i>
+							<span>Dashboard</span>
+						</x-admin.nav-link>
 					</li>
 
 					{{-- Postagens --}}
-					<li class="list-none border-b">
-						<span class="hover:text-brown-900 cursor-pointer transition-colors flex items-center pb-2 text-base border-b" id="nav-item">
+					<li class="list-none">
+						<x-admin.nav-link href="/sistema/posts" :active="request()->is('sistema/posts')">
 							<i class="ph-bold ph-pencil-simple-line text-lg w-5 mr-3"></i>
 							<span>Postagens</span>
-							<i class="ph-bold ph-caret-right text-[14px] ml-auto transition-all"></i>
-						</span>
-
-						<ul class="ml-5 pl-5 relative h-0 transition-all border-l border-gray-200" id="drop-down">
-							<li class="list-none py-2">
-								<span>
-									<x-admin.nav-link href="/sistema/posts"
-										:active="request()->is('/sistema/posts')">Listagem</x-admin.nav-link>
-								</span>
-							</li>
-
-							<li class="list-none py-2">
-								<span>
-									<x-admin.nav-link href="/sistema/posts/categorias"
-										:active="request()->is('/posts/categorias')">Categorias</x-admin.nav-link>
-								</span>
-							</li>
-
-							<li class="list-none py-2">
-								<span>
-									<x-admin.nav-link href="/sistema/posts/comentarios"
-										:active="request()->is('/posts/comentarios')">Comentários</x-admin.nav-link>
-								</span>
-							</li>
-						</ul>
+						</x-admin.nav-link>
 					</li>
 
+					<li class="list-none">
+						<x-admin.nav-link href="/sistema/posts/categorias" :active="request()->is('sistema/posts/categorias')">
+							<i class="ph-bold ph-list text-lg w-5 mr-3"></i>
+							<span>Categorias</span>
+						</x-admin.nav-link>
+					</li>
+
+					<li class="list-none">
+						<x-admin.nav-link href="/sistema/posts/comentarios" :active="request()->is('sistema/posts/comentarios')">
+							<i class="ph-bold ph-chat text-lg w-5 mr-3"></i>
+							<span>Comentários</span>
+						</x-admin.nav-link>
+					</li>
+
+
 					{{-- Usuários --}}
-					<li class="list-none border-b-2 pb-2">
-						<span>
-							<x-admin.nav-link href="/sistema/usuarios">
-								<i class="ph-bold ph-users text-lg w-5 mr-3"></i>
-								<span>Usuários</span>
-							</x-admin.nav-link>
-						</span>
+					<li class="list-none">
+						<x-admin.nav-link href="/sistema/usuarios" :active="request()->is('sistema/usuarios')">
+							<i class="ph-bold ph-users text-lg w-5 mr-3"></i>
+							<span>Usuários</span>
+						</x-admin.nav-link>
 					</li>
 
 					{{-- Administradores --}}
 					<li class="list-none">
-						<span>
-							<x-admin.nav-link href="/sistema/administradores">
-								<i class="ph-bold ph-user text-lg w-5 mr-3"></i>
-								<span>Administradores</span>
-							</x-admin.nav-link>
-						</span>
+						<x-admin.nav-link href="/sistema/administradores" :active="request()->is('sistema/administradores')">
+							<i class="ph-bold ph-user text-lg w-5 mr-3"></i>
+							<span>Administradores</span>
+						</x-admin.nav-link>
 					</li>
 				</ul>
 			</nav>
 		</header>
 
 		<div class="bg-gray-100 w-full h-full min-h-screen">
-			<main class="p-8 mx-auto relative left-[128px]" style="width: calc(100% - 256px); max-width: 1300px;">{{ $slot }}</main>
+			<main class="p-8 mx-auto relative left-[128px]" style="width: calc(100% - 256px); max-width: 1300px;">
+				{{ $slot }}
+			</main>
 		</div>
 	</div>
 </body>

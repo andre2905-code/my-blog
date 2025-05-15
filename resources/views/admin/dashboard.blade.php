@@ -1,5 +1,5 @@
 <x-admin.layout>
-	<h2>Visão geral</h2>
+	<x-admin.page-heading>Visão geral</x-admin.page-heading>
 
 	<section class="bg-white my-6 p-8">
 		<h3>Postagens mais visitadas</h3>

@@ -1,11 +1,11 @@
 @props(['active' => false])
 
 @php
-	$class = "text-brown-900";
+	$class = "text-brown-900 bg-brown-200 shadow-lg";
 
 	if (!$active) {
-		$class = "text-inherit";
+		$class = "text-inherit hover:text-brown-200";
 	}
 @endphp
 
-<a {{ $attributes }} class="{{ $class }} rounded-md text-sm font-medium hover:text-brown-900 transition-colors flex items-center">{{ $slot }}</a>
+<a {{ $attributes }} class="{{ $class }} rounded text-sm font-medium transition-all flex items-center py-1 px-2">{{ $slot }}</a>

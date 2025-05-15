@@ -34,3 +34,5 @@ Route::get('/sistema/posts', [PostController::class, 'list']);
 Route::get('/sistema/posts/categorias', [CategoryController::class, 'list']);
 Route::get('/sistema/posts/comentarios', [CommentController::class, 'show']);
 Route::get('/sistema/usuarios', [RegisteredUserController::class, 'show']);
+
+Route::get('/sistema/posts/criar', [PostController::class, 'create']);

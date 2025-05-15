@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use App\Models\Category;
 use App\Models\Post;
+use GuzzleHttp\Psr7\Query;
 use Illuminate\Http\Request;
 
 class PostController extends Controller
@@ -18,7 +19,8 @@ class PostController extends Controller
 		]);
 	}
 
-	public function show($slug) {
+	public function show($slug)
+	{
 		$post = Post::where('slug', $slug)->firstOrFail();
 
 		$relatedPosts = $post->where('category_id', $post->category_id)
@@ -35,8 +37,19 @@ class PostController extends Controller
 	}
 
 	// Para o painel de administrador
-	public function list() {
+	public function list()
+	{
 		$posts = Post::all();
 		return view('admin.posts.posts-listing', compact('posts'));
+	}
+
+	public function create()
+	{
+		return view('admin.posts.create');
+	}
+
+	public function store()
+	{
+		// coming soon
 	}
 }

@@ -14,4 +14,4 @@ nav_item.forEach((item, i) => {
 			chevron[i].classList.add('rotate-90');
 		}
 	})
-})
+});
