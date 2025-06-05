@@ -102,3 +102,8 @@ h5 {
 .switch .switch-wrapper input:checked+.switch-button::before {
 	transform: translateX(22px);
 }
+
+div.tox-promotion,
+div.tox-statusbar__right-container {
+	display: none !important;
+}

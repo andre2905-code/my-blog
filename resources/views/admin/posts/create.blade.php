@@ -4,7 +4,7 @@
 	<x-admin.section>
 
 		<x-admin.forms.form action="" method="POST">
-			<div class="flex gap-4">
+			<div class="flex gap-4 pb-4">
 				<x-admin.forms.input name="post_title" label="Título" />
 
 				<div class="w-full flex flex-col gap-2">
@@ -17,7 +17,7 @@
 					</select>
 				</div>
 			</div>
-			<textarea name="blog_content" id="blog_content" cols="30" rows="10" class="border mt-6"></textarea>
+			<x-tinymce.tinymce-editor />
 		</x-admin.forms.form>
 
 	</x-admin.section>

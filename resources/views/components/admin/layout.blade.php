@@ -10,6 +10,9 @@
 	<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
 	<link rel="stylesheet" type="text/css"
 		href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/bold/style.css" />
+
+	<x-tinymce.tinymce-config />
+
 	<title>Sistema - Meu Blog</title>
 
 	@vite(['resources/js/app.js', 'resources/css/app.css'])
