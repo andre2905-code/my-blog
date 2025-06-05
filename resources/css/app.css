@@ -21,7 +21,7 @@ h5 {
 
 #login-page-main {
 	background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.2)),
-		url('../images/mountainous-landscape-2402590_1280.jpg');
+	url('../images/mountainous-landscape-2402590_1280.jpg');
 	background-repeat: no-repeat;
 	background-size: cover;
 }
@@ -106,4 +106,8 @@ h5 {
 div.tox-promotion,
 div.tox-statusbar__right-container {
 	display: none !important;
+}
+
+input[type="file"]#file-upload-button {
+	background-color: red;
 }

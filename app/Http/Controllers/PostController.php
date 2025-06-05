@@ -48,8 +48,8 @@ class PostController extends Controller
 		return view('admin.posts.create');
 	}
 
-	public function store()
+	public function store(Request $request)
 	{
-		// coming soon
+		dd($request);
 	}
 }
