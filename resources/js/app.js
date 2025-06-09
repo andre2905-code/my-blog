@@ -15,3 +15,33 @@ nav_item.forEach((item, i) => {
 		}
 	})
 });
+
+const createCategoryButton = document.getElementById('create_category');
+const closePopupButton = document.querySelector('#close_popup_button')
+const modalWrapper = document.querySelector('div#modal-wrapper');
+
+const toggleModal = (element) => {
+	/**
+	 * Cria função
+	 * Parara
+	 */
+	let opened = !element.classList.contains('hidden');
+
+	if (opened) {
+		element.classList.add('hidden')
+	} else {
+		element.classList.remove('hidden')
+	}
+
+	opened = !opened
+
+	console.log(opened)
+};
+
+createCategoryButton.addEventListener('click', () => {
+	modalWrapper.classList.remove('hidden')
+});
+closePopupButton.addEventListener('click', () => {
+	modalWrapper.classList.add('hidden')
+});
+
