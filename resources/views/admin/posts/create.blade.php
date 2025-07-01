@@ -21,15 +21,16 @@
 					</select>
 				</div>
 			</div>
+			
+			<div>
+				<x-admin.forms.file-input name="image" label="Imagem da postagem"/>
+			</div>
 
 			<div class="space-y-2">
 				<x-admin.forms.label name="content" label="Conteúdo do post" />
 				<x-tinymce.tinymce-editor />
 			</div>
 
-			<div>
-				<x-admin.forms.file-input name="image" label="Imagem da postagem"/>
-			</div>
 
 			<div class="flex w-full pt-4">
 				<x-admin.forms.button value="Cadastrar postagem" />

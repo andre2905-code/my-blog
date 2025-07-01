@@ -1,7 +1,7 @@
 @props(['label', 'name'])
 
 
-	<div class="w-full flex flex-col gap-2 my-4">
+	<div class="w-full flex flex-col gap-2">
 		@if ($label)
 			<x-admin.forms.label :$name :$label />
 		@endif

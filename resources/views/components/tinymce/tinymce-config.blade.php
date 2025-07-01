@@ -2,6 +2,7 @@
 
 <script>
 	tinymce.init({
+		license_key: 'gpl',
 		selector: 'textarea#myeditorinstance', // Replace this CSS selector to match the placeholder element for TinyMCE,
 		plugins: 'code table lists image',
 		toolbar: 'code | undo redo | blocks | bold italic | alignleft aligncenter alignright | indent outdent | bullist numlist | table | image',
