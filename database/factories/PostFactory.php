@@ -23,7 +23,7 @@ class PostFactory extends Factory
 			'title' => fake()->sentence(6, true),
 			'content' => fake()->text(),
 			'description' => fake()->text(255),
-			'image' => 'https://picsum.photos/seed/' . rand(0, 100000) . '/500/220',
+			'image' => 'https://picsum.photos/seed/' . rand(0, 100000) . '/1470/980',
 			'likes' => fake()->numberBetween(0, 100000)
 		];
 	}

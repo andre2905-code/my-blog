@@ -1,3 +1,3 @@
 @props(['active' => false])
 
-<a {{ $attributes }} class="{{ $active ? 'text-[#573C27]' : 'text-inherit' }} rounded-md  text-2sm font-medium">{{ $slot }}</a>
+<a {{ $attributes }} class="text-brown-900 rounded-md text-2sm font-medium">{{ $slot }}</a>

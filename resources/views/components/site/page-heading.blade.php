@@ -1,1 +1,1 @@
-<h2 class="text-3xl font-bold text-brown-900">{{ $slot }}</h2>
+<h2 class="text-2xl md:text-3xl font-medium  text-brown-900">{{ $slot }}</h2>

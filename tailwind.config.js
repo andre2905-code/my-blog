@@ -4,18 +4,24 @@ export default {
 		'./resources/**/*.blade.php',
 		'./resources/**/*.js',
 	],
-  theme: {
+	theme: {
 		extend: {
 			colors: {
-				"brown-900": "#573C27",
-				"brown-700": "#816550",
-				"brown-300": "#AC9786",
-				"brown-200": "#D6C4B6",
-				"orange-200": "#FFD1AE",
-				"orange-300": "#FFB984"
+				brown: {
+					50: '#F9F5F1',
+					100: '#F0EAE4',
+					200: '#E0D5C9',
+					300: '#CDB9A4',
+					400: '#AC8D70',
+					500: '#8C7055',
+					600: '#73583F',
+					700: '#573C27',
+					800: '#3F2C1C',
+					900: '#291C12',
+				},
 			}
 		},
-  },
-  plugins: [],
+	},
+	plugins: [],
 }
 

@@ -9,7 +9,7 @@
 		crossorigin="anonymous" referrerpolicy="no-referrer" />
 	<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
 
-	{{-- Phosphor fonts --}}
+	{{-- Phosphor icons --}}
 	<link rel="stylesheet" type="text/css"
 		href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/bold/style.css" />
 
