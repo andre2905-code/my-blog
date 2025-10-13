@@ -19,6 +19,11 @@ export default {
 					800: '#3F2C1C',
 					900: '#291C12',
 				},
+			},
+
+			fontFamily: {
+				'sans': ['Inter', 'system-ui', 'sans-serif'],
+				'serif': ['Crimson Text', 'Georgia', 'serif']
 			}
 		},
 	},

@@ -73,7 +73,7 @@
 				@guest
 				<x-site.nav-link href="/login" :active="request()->is('login')">Entrar</x-site.nav-link>
 				<x-site.nav-link href="/cadastro" :active="request()->is('cadastro')">Cadastrar</x-site.nav-link>
-				@endguest
+				@endgues
 			</div> --}}
 		</div>
 	</header>
@@ -82,22 +82,31 @@
 		{{ $slot }}
 	</main>
 
-	<footer class="bg-[#573C27] text-white px-32 py-10">
-		<div>
-			<ul>
-				<li>
-					<x-site.nav-link href="/posts">Posts</x-site.nav-link>
-				</li>
-				<li>
-					<x-site.nav-link href="/tecnologia">Tecnologia</x-site.nav-link>
-				</li>
-				<li>
-					<x-site.nav-link href="/lifestyle">Lifestyle</x-site.nav-link>
-				</li>
-				<li>
-					<x-site.nav-link href="/sobre">Sobre</x-site.nav-link>
-				</li>
-			</ul>
+	<footer class="bg-brown-700 text-brown-100">
+		<div class="container mx-auto px-4 py-12">
+			<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+				<div>
+					<h3 class="text-xl font-bold mb-4 text-brown-100">
+						Nome do Blog
+					</h3>
+					<p class="mb-4 text-brown-200">Um espaço para compartilhar experiências pessoais, reflexões sobre a Palavra de Deus e descobertas no mundo da tecnologia.</p>
+				</div>
+
+				<div>
+					<h3 class="text-xl font-bold mb-4 text-brown-100">Links rápidos</h3>
+					<ul class="space-y-2">
+						@foreach($categories as $category)
+							<li>
+								<a href="/categories/{{ $category->slug }}" class="hover:text-white transition duration-200">{{ $category->title }}</a>
+							</li>
+						@endforeach
+					</ul>
+				</div>
+			</div>
+
+			<div class="border-t border-brown-600 mt-8 pt-8 text-center text-brown-300">
+				<p>2025 [Nome do blog]. Todos os direitos reservados</p>
+			</div>
 		</div>
 	</footer>
 </body>

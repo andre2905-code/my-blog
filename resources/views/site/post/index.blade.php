@@ -24,24 +24,34 @@
 
 			<x-site.featured-post :post="$posts[0]" />
 
-			<div class="my-16 text-center">
+			<div class="my-16">
 				<h2 class="text-2xl md:text-3xl text-brown-700 font-semibold mb-8">Categorias</h2>
 
 				{{-- Lista categorias --}}
 				<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-					@for ($i = 0; $i < 3; $i++)
+					@foreach ($categories as $category)
 						<a href="#">
 							<div class="p-6 border border-brown-200 rounded-lg transition-all duration-200 hover:border-brown-400 hover:shadow-sm">
 								<h3 class="text-xl font-medium mb-3 text-brown-700 group-hover:text-brown-800">
-									Categoria
+									{{ $category->title }}
 								</h3>
 
 								<p class="text-brown-600 text-sm leading-relaxed">
-									Lorem ipsum dolor, sit amet consectetur adipisicing elit
+									Descrição da categoria
 								</p>
 							</div>
 						</a>
-					@endfor
+					@endforeach
+				</div>
+			</div>
+
+			<div class="mb-12">
+				<x-site.section-title>Postagens Recentes</x-site.section-title>
+
+				<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+					@foreach ($posts as $post)
+						<x-site.recent-post-card :$post />
+					@endforeach
 				</div>
 			</div>
 

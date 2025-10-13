@@ -20,6 +20,10 @@ h5 {
 	font-family: "Inter", sans-serif;
 }
 
+ul li {
+	list-style: none;
+}
+
 #login-page-main {
 	background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.2)),
 	url('../images/mountainous-landscape-2402590_1280.jpg');
