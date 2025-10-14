@@ -17,7 +17,7 @@
 				Continuar lendo <i class="ph-bold ph-arrow-right text-xs"></i>
 			</a>
 
-			<button class="inline-flex items-center justify-center whitespace-nowrap rounded-md font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 hover:bg-accent gap-2 text-sm px-2 py-1 h-auto text-brown-600 hover:text-brown-700">
+			<button class="inline-flex items-center justify-center whitespace-nowrap rounded-md font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 hover:bg-brown-400 gap-2 text-sm px-2 py-1 h-auto text-brown-600 hover:text-brown-700">
 				<i class="ph-bold ph-heart"></i>
 
 				<span>{{ $post->likes }}</span>
