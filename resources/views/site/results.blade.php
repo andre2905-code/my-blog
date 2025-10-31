@@ -18,9 +18,9 @@
 			</div>
 		@else
 			<div class="text-center py-12">
-				<div class="text-2xl font-bold mb-4">Nenhum post encontrado</div>
+				<div class="text-2xl font-bold mb-4 text-brown-700">Nenhum post encontrado</div>
 				<p class="text-brown-600 mb-8">Ainda não temos artigos nesta categoria. Volte em breve para novidades!</p>
-				<a href="/" class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 bg-primary text-primary-foreground hover:bg-primary/90 h-10 px-4 py-2">
+				<a href="/" class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 bg-brown-700 text-white hover:bg-brown-600 h-10 px-4 py-2">
 				Voltar para a página inicial
 				<a>
 			</div>
