@@ -1,8 +1,8 @@
 @props(['post'])
 
-<div class="flex h-full border shadow-sm hover:shadow-md rounded-md overflow-hidden">
+<div class="flex border shadow-sm hover:shadow-md rounded-md overflow-hidden h-[450px]">
 	<div class="md:w-1/2 h-full">
-		<img src="{{ $post->image }}" alt="" class="w-full h-48 md:h-full object-fill">
+		<img src="/images/{{ $post->image }}" alt="" class="w-full h-48 md:h-full object-fill">
 	</div>
 
 	<div class="flex flex-col md:w-1/2">
@@ -40,7 +40,7 @@
 				<i class="ph-bold ph-heart text-lg"></i>
 				<span>{{ $post->likes }}</span>
 			</button>
-			
+
 		</div>
 	</div>
 </div>

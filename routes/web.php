@@ -1,39 +1,65 @@
 <?php
 
+use App\Http\Controllers\AdminRegisteredUserController;
+use App\Http\Controllers\AdminSessionController;
 use App\Http\Controllers\CategoryController;
 use App\Http\Controllers\CommentController;
+// use App\Http\Controllers\CommentController;
 use App\Http\Controllers\PostController;
 use App\Http\Controllers\RegisteredUserController;
 use App\Http\Controllers\SessionController;
 use Illuminate\Support\Facades\Route;
 
-Route::get('/', [PostController::class, 'index']);
+Route::prefix('/')->name('blog.')->group(function () {
 
-Route::middleware('guest')->group(function () {
-	Route::get('cadastro', [RegisteredUserController::class, 'create']);
-	Route::post('cadastro', [RegisteredUserController::class, 'store']);
+	Route::get('/', [PostController::class, 'index'])->name('home');
 
-	Route::get('login', [SessionController::class, 'create']);
-	Route::post('login', [SessionController::class, 'store']);
+	Route::middleware('guest')->group(function () {
+		Route::get('cadastro', [RegisteredUserController::class, 'create'])->name('register');
+		Route::post('cadastro', [RegisteredUserController::class, 'store'])->name('register.store');
+
+		Route::get('login', [SessionController::class, 'create'])->name('login');
+		Route::post('login', [SessionController::class, 'store'])->name('login.store');
+	});
+
+	Route::middleware('auth')->group(function () {
+		Route::delete('/logout', [SessionController::class, 'destroy']);
+
+		Route::get('/categories/{slug}', [CategoryController::class, 'show']);
+
+		Route::get('/posts/{slug}', [PostController::class, 'show']);
+	});
 });
 
-Route::middleware('auth')->group(function () {
-	Route::delete('/logout', [SessionController::class, 'destroy']);
+
+// Admin routes
+Route::prefix('sistema')->name('admin.')->group(function () {
+	Route::middleware('guest:admin')->group(function () {
+		// Admin login route
+		Route::get('/login', [AdminSessionController::class, 'create'])->name('login');
+		Route::post('/login', [AdminSessionController::class, 'store'])->name('login.store');
+
+		// Admin register route
+		// Route::get('cadastro', [AdminRegisteredUserController::class, 'create'])->name('register');
+		// Route::post('cadastro', [AdminRegisteredUserController::class, 'store'])->name('register.store');
+	});
+
+	Route::middleware('auth:admin')->group(function () {
+		Route::get('/', fn() => view('admin.dashboard'))->name('dashboard');
+
+		Route::post('logout', [AdminSessionController::class, 'destroy'])->name('logout');
+
+		Route::name('posts.')->group(function () {
+			Route::get('/posts', [PostController::class, 'list'])->name('list');
+			Route::get('/posts/criar', [PostController::class, 'create'])->name('create');
+			Route::post('/posts/criar', [PostController::class, 'store'])->name('store');
+
+			Route::get("/posts/editar/{post}", [PostController::class, 'edit'])->name('edit');
+			Route::post("/posts/editar/{id}", [PostController::class, 'update'])->name('update');
+		});
+
+		Route::get('/posts/categorias', [CategoryController::class, 'list']);
+		Route::get('/posts/comentarios', [CommentController::class, 'show']);
+		Route::get('/usuarios', [RegisteredUserController::class, 'index']);
+	});
 });
-
-Route::get('/categories/{slug}', [CategoryController::class, 'show']);
-
-Route::get('/posts/{slug}', [PostController::class, 'show']);
-
-// Painel de administrador
-Route::get('/sistema', function () {
-	return view('admin.dashboard');
-});
-
-Route::get('/sistema/posts', [PostController::class, 'list']);
-Route::get('/sistema/posts/categorias', [CategoryController::class, 'list']);
-Route::get('/sistema/posts/comentarios', [CommentController::class, 'show']);
-Route::get('/sistema/usuarios', [RegisteredUserController::class, 'show']);
-
-Route::get('/sistema/posts/criar', [PostController::class, 'create']);
-Route::post('/sistema/posts/criar', [PostController::class, 'create']);

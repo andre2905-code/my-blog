@@ -19,7 +19,7 @@ class PostFactory extends Factory
 	public function definition(): array
 	{
 		return [
-			'user_id' => 1,
+			'admin_id' => 1,
 			'title' => fake()->sentence(6, true),
 			'content' => fake()->text(),
 			'description' => fake()->text(255),

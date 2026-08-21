@@ -12,4 +12,4 @@
 	}
 @endphp
 
-<img class="{{ $class }}" src="{{ $post->image }}" alt="Imagem do post" />
+<img class="{{ $class }}" src="/images/{{ $post->image }}" alt="Imagem do post" />

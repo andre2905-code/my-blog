@@ -9,7 +9,7 @@ export default {
 	theme: {
 		extend: {
 			colors: {
-        border: 'hsl(var(--border))',
+				border: 'hsl(var(--border))',
 				input: 'hsl(var(--input))',
 				ring: 'hsl(var(--ring))',
 				background: 'hsl(var(--background))',
@@ -64,11 +64,13 @@ export default {
 					800: '#3F2C1C',
 					900: '#291C12',
 				},
+			},
 		},
 		fontFamily: {
 			'sans': ['Inter', 'system-ui', 'sans-serif'],
 			'serif': ['Crimson Text', 'Georgia', 'serif']
 		}
 	},
+
 	plugins: [],
 }

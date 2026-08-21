@@ -38,11 +38,11 @@
 					@endforeach
 
 					<div class="flex ml-4">
-						<a href="/login" class="border border-gray-100 px-3 h-9 flex items-center justify-center gap-1 text-gray-700 rounded-md text-2sm font-medium">
+						<a href="{{ route('blog.login') }}" class="border border-gray-100 px-3 h-9 flex items-center justify-center gap-1 text-gray-700 rounded-md text-2sm font-medium">
 							<i class="ph-bold ph-sign-in"></i>
 							<span>Entrar</span>
 						</a>
-						<a href="/login"
+						<a href="{{ route('blog.register') }}"
 							class="border border-gray-100 px-3 h-9 flex items-center justify-center gap-1 text-white rounded-md text-2sm font-medium bg-brown-900 ml-2">
 							<i class="ph-bold ph-user-plus"></i>
 							<span>Cadastrar</span>

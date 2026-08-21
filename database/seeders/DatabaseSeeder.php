@@ -2,6 +2,7 @@
 
 namespace Database\Seeders;
 
+use App\Models\Admin;
 use App\Models\Category;
 use App\Models\Post;
 use App\Models\User;
@@ -16,6 +17,7 @@ class DatabaseSeeder extends Seeder
 	public function run(): void
 	{
 		User::factory(50)->create();
+		Admin::factory(1)->create();
 
 		$this->call(PostSeeder::class);
 	}

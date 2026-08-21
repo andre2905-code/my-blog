@@ -1,4 +1,6 @@
 <x-admin.layout>
+
+	<x-admin.toast class="bg-green-100 text-green-700 p-4 rounded" />
 	<x-admin.page-heading>Postagens</x-admin.page-heading>
 
 	<section class="bg-white my-6 p-8">
@@ -26,12 +28,14 @@
 					</div>
 
 					<div class="flex-1 px-2">
-						<p>{{ $post->user->name }}</p>
+						<p>{{ $post->admin->name }}</p>
 					</div>
 
 					<div class="flex-1 px-2 space-x-4">
 
-						<i class="text-[22px] ph-bold ph-note-pencil hover:text-brown-900 cursor-pointer transition-colors"></i>
+						<a href="{{ route("admin.posts.edit", ['post' => $post]) }}">
+							<i class="text-[22px] ph-bold ph-note-pencil hover:text-brown-900 cursor-pointer transition-colors"></i>
+						</a>
 						<i class="text-[22px] ph-bold ph-eye hover:text-brown-900 cursor-pointer transition-colors"></i>
 						<i class="text-[22px] ph-bold ph-trash hover:text-red-800 cursor-pointer transition-colors"></i>
 

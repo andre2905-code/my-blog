@@ -4,7 +4,7 @@
 	<section class="bg-white my-6 p-8">
 		<h3>Postagens mais visitadas</h3>
 
-		{{-- //TODO: Filtrar posts por mais visitados --}}
+		{{-- // TODO: Filtrar posts por mais visitados --}}
 		<div class="my-4">
 				<div class="flex justify-between border-b mb-2 py-2">
 					<div class="flex-1 px-2 text-xs text-gray-500"><span>TITULO</span></div>

@@ -32,7 +32,7 @@ class RegisteredUserController extends Controller
 		return redirect('/');
 	}
 
-	public function show()
+	public function index()
 	{
 		$users = User::all();
 

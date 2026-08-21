@@ -17,16 +17,18 @@ class Post extends Model
 		});
 	}
 
-	public function user()
+	public function admin()
 	{
-		return $this->belongsTo(User::class);
+		return $this->belongsTo(Admin::class);
 	}
 
-	public function category() {
-			return $this->belongsTo(Category::class);
+	public function category()
+	{
+		return $this->belongsTo(Category::class);
 	}
 
-	public function comments() {
+	public function comments()
+	{
 		return $this->hasMany(Comment::class);
 	}
 }

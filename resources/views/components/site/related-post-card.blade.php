@@ -8,7 +8,7 @@
 			<h3 class="text-lg font-medium">{{ $post->title }}</h3>
 
 			<div class="flex justify-between">
-				<p class="font-medium">{{ $post->user->name }}</p>
+				<p class="font-medium">{{ $post->admin->name }}</p>
 				<span>{{ $post->created_at->translatedFormat('d \d\e F \d\e Y') }}</span>
 			</div>
 		</div>

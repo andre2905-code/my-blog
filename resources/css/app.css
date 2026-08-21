@@ -82,7 +82,7 @@ ul li {
 	}
 
 	h4 {
-		@apply text-lg
+		@apply text-lg;
 	}
 
 	blockquote {
