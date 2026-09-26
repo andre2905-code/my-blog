@@ -9,7 +9,7 @@
 	<div class="mx-auto w-full max-w-[1400px] px-4 py-12">
 
 		<div class="mb-16 text-center text-brown-700">
-			<h1 class="text-4xl md:text-5xl lg:text-6xl mb-4">Caminho da Sabedoria</h1>
+			<h1 class="hero-title text-4xl md:text-6xl lg:text-7xl mb-4 font-semibold">Diário d'um Peregrino</h1>
 			<p class="mx-auto max-w-2xl text-lg text-brown-600 leading-relaxed">Um espaço para compartilhar experiências
 				pessoais, reflexões sobre a Palavra de Deus e descobertas no mundo da
 				tecnologia.</p>
@@ -25,7 +25,7 @@
 			<x-site.featured-post :post="$posts[0]" />
 
 			<div class="my-16">
-				<h2 class="text-2xl md:text-3xl text-brown-700 font-semibold mb-8">Categorias</h2>
+				<x-site.section-title>Categorias</x-site.section-title>
 
 				{{-- Lista categorias --}}
 				<div class="grid grid-cols-1 md:grid-cols-3 gap-6">

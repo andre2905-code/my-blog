@@ -1,44 +1,45 @@
 import './bootstrap';
-import Toastify from 'toastify-js';
+import { Toast } from './alerts';
+import Swal from 'sweetalert2';
 
-const toastElement = document.getElementById("admin-toast");
+window.Toast = Toast;
 
-if (toastElement) {
-	const { success, error } = toastElement.dataset;
+document.addEventListener("DOMContentLoaded", () => {
+	document.querySelectorAll('.form-delete').forEach((form) => {
+		form.addEventListener('submit', (event) => {
+			event.preventDefault();
 
-	if (success) {
-		Toastify({
-			text: success,
-			duration: 3000,
-			close: true,
-			gravity: 'top',
-			position: 'center',
-			backgroundColor: '#4CAF50',
-		}).showToast();
-	}
-
-	if (error) {
-		Toastify({
-			text: error,
-			duration: 3000,
-			close: true,
-			gravity: 'top',
-			position: 'right',
-			backgroundColor: '#F44336',
-		}).showToast();
-	}
-}
+			Swal.fire({
+				title: 'Tem certeza que deseja excluir este recurso?',
+				text: 'Essa ação não poderá ser desfeita!',
+				icon: 'warning',
+				showCancelButton: true,
+				cancelButtonColor: '#ed0000',
+				cancelButtonText: 'Cancelar',
+				confirmButtonColor: '#04d107',
+				confirmButtonText: 'Sim, excluir!',
+			}).then((result) => {
+				if (result.isConfirmed) {
+					this.submit();
+				}
+			})
+		});
+	});
+});
 
 const createCategoryButton = document.getElementById('create_category');
 const closePopupButton = document.querySelector('#close_popup_button')
 const modalWrapper = document.querySelector('div#modal-wrapper');
 
-createCategoryButton.addEventListener('click', () => {
-	modalWrapper.classList.remove('hidden')
-});
-closePopupButton.addEventListener('click', () => {
-	modalWrapper.classList.add('hidden')
-});
-modalWrapper.addEventListener('click', () => {
-	modalWrapper.classList.add('hidden')
-})
+if (createCategoryButton && modalWrapper && closePopupButton) {
+	createCategoryButton.addEventListener('click', () => {
+		modalWrapper.classList.remove('hidden')
+	});
+	closePopupButton.addEventListener('click', () => {
+		modalWrapper.classList.add('hidden')
+	});
+	modalWrapper.addEventListener('click', () => {
+		modalWrapper.classList.add('hidden')
+	});
+}
+

@@ -36,9 +36,17 @@
 						<a href="{{ route("admin.posts.edit", ['post' => $post]) }}">
 							<i class="text-[22px] ph-bold ph-note-pencil hover:text-brown-900 cursor-pointer transition-colors"></i>
 						</a>
-						<i class="text-[22px] ph-bold ph-eye hover:text-brown-900 cursor-pointer transition-colors"></i>
-						<i class="text-[22px] ph-bold ph-trash hover:text-red-800 cursor-pointer transition-colors"></i>
 
+						<i class="text-[22px] ph-bold ph-eye hover:text-brown-900 cursor-pointer transition-colors"></i>
+
+						<form action="{{ route("admin.posts.destroy", ['id' => $post->id]) }}" method="POST" class="form-delete inline">
+							@csrf
+							@method('DELETE')
+							<button type="submit">
+								<i class="text-[22px] ph-bold ph-trash hover:text-brown-900 cursor-pointer transition-colors"></i>
+							</button>
+
+						</form>
 					</div>
 				</div>
 

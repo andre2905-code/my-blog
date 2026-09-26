@@ -15,7 +15,7 @@
 		href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
 		rel="stylesheet">
 
-	<title #heading>Blog do Dézin</title>
+	<title #heading>Diário d'um peregrino</title>
 
 	@vite(['resources/js/app.js', 'resources/css/app.css'])
 </head>
@@ -26,8 +26,8 @@
 	<header class="relative border-b shadow-sm">
 		<div class="container p-4 mx-auto w-full max-w-[1400px]">
 			<div class="flex justify-between items-center">
-				<a href="/" class="text-2xl md:text-3xl font-medium text-brown-700">
-					<span>Caminho da Sabedoria</span>
+				<a href="/" class="logo text-2xl md:text-5xl font-medium text-brown-700">
+					<span class="font-medium">Diário d'um Peregrino</span>
 				</a>
 
 				<nav class="flex items-center space-x-8">
@@ -87,7 +87,7 @@
 			<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
 				<div>
 					<h3 class="text-xl font-bold mb-4 text-brown-100">
-						Nome do Blog
+						Diário d'um Peregrino
 					</h3>
 					<p class="mb-4 text-brown-200">Um espaço para compartilhar experiências pessoais, reflexões sobre a Palavra de Deus e descobertas no mundo da tecnologia.</p>
 				</div>
@@ -109,6 +109,24 @@
 			</div>
 		</div>
 	</footer>
+
+	<script>
+		document.addEventListener('DOMContentLoaded', () => {
+			@if (session('success'))
+				window.Toast.fire({
+					icon: 'success',
+					title: @json(session('success')),
+				});
+			@endif
+
+			@if (session('error'))
+				window.Toast.fire({
+					icon: 'error',
+					title: @json(session('error')),
+				});
+			@endif
+		});
+	</script>
 </body>
 
 </html>

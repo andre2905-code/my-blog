@@ -10,6 +10,10 @@
 	if ($size === 'large') {
 		$class = 'w-full h-48';
 	}
+
+	if ($size === 'cover') {
+		$class = 'w-full h-full object-cover';
+	}
 @endphp
 
 <img class="{{ $class }}" src="/images/{{ $post->image }}" alt="Imagem do post" />

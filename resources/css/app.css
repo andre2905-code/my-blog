@@ -1,15 +1,28 @@
 @import url('https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=My+Soul&family=Qwigley&display=swap');
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 * {
 	outline: 0;
-	font-family: "Inter", sans-serif;
+	font-family: "Crimson Text", sans-serif;
+}
+
+header a.logo span {
+	font-family: "Qwigley";
+}
+
+.hero-title {
+	font-family: "Qwigley";
 }
 
 h1 {
 	font-weight: 300;
+}
+
+h1.post-title {
+	font-family: "Qwigley";
 }
 
 h1,
@@ -18,6 +31,23 @@ h3,
 h4,
 h5 {
 	font-family: "Inter", sans-serif;
+}
+
+.post-content * {
+	font-family: "Crimson Text";
+}
+
+.post-content *:not(h2, h3, h4, h5) {
+	font-size: 18px;
+}
+
+.post-content h2 {
+	font-size: 28px;
+}
+
+.post-content h3 {
+	font-family: "Crimson Text", "Georgia", "serif";
+	font-size: 24px;
 }
 
 ul li {
@@ -72,18 +102,6 @@ ul li {
     --sidebar-border: 220 13% 91%;
     --sidebar-ring: 217.2 91.2% 59.8%;
   }
-
-	h2 {
-		@apply text-2xl;
-	}
-
-	h3 {
-		@apply text-xl;
-	}
-
-	h4 {
-		@apply text-lg;
-	}
 
 	blockquote {
 		@apply italic ml-6 pl-4 border-l-4 border-gray-300;

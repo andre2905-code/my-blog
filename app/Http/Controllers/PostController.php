@@ -51,9 +51,7 @@ class PostController extends Controller
 
 	public function store(Request $request)
 	{
-		// dd($request);
-
-		$payload = $request->validate([
+		$request->validate([
 			'title' => 'required',
 			'content' => 'required',
 			'category_id' => 'required|exists:categories,id',
@@ -82,8 +80,6 @@ class PostController extends Controller
 		} else {
 			return back()->with('error', 'Ocorreu um erro ao criar o post. Tente novamente.');
 		}
-
-		// dd($request);
 	}
 
 	public function edit(Post $post)

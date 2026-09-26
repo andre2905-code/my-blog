@@ -19,9 +19,9 @@
 
 					<div class="flex-1 px-2">
 						<p>
-						<div class="bg-gray-200 w-fit min-w-8 p-1.5 rounded-lg text-center">
-							{{ count($category->posts) }}
-						</div>
+							<div class="bg-gray-200 w-fit min-w-8 p-1.5 rounded-lg text-center">
+								{{ count($category->posts) }}
+							</div>
 						</p>
 					</div>
 

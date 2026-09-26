@@ -14,6 +14,8 @@ Route::prefix('/')->name('blog.')->group(function () {
 
 	Route::get('/', [PostController::class, 'index'])->name('home');
 
+	Route::get('/posts/{slug}', [PostController::class, 'show']);
+
 	Route::middleware('guest')->group(function () {
 		Route::get('cadastro', [RegisteredUserController::class, 'create'])->name('register');
 		Route::post('cadastro', [RegisteredUserController::class, 'store'])->name('register.store');
@@ -27,7 +29,9 @@ Route::prefix('/')->name('blog.')->group(function () {
 
 		Route::get('/categories/{slug}', [CategoryController::class, 'show']);
 
-		Route::get('/posts/{slug}', [PostController::class, 'show']);
+		Route::name('comments.')->group(function () {
+			Route::post('/posts/{post}/comentarios', [CommentController::class, 'store'])->name('store');
+		});
 	});
 });
 
@@ -47,7 +51,7 @@ Route::prefix('sistema')->name('admin.')->group(function () {
 	Route::middleware('auth:admin')->group(function () {
 		Route::get('/', fn() => view('admin.dashboard'))->name('dashboard');
 
-		Route::post('logout', [AdminSessionController::class, 'destroy'])->name('logout');
+		Route::delete('logout', [AdminSessionController::class, 'destroy'])->name('logout');
 
 		Route::name('posts.')->group(function () {
 			Route::get('/posts', [PostController::class, 'list'])->name('list');
@@ -56,10 +60,18 @@ Route::prefix('sistema')->name('admin.')->group(function () {
 
 			Route::get("/posts/editar/{post}", [PostController::class, 'edit'])->name('edit');
 			Route::post("/posts/editar/{id}", [PostController::class, 'update'])->name('update');
+
+			Route::delete("/posts/deletar/{id}", [PostController::class, 'destroy'])->name('destroy');
 		});
 
-		Route::get('/posts/categorias', [CategoryController::class, 'list']);
-		Route::get('/posts/comentarios', [CommentController::class, 'show']);
+		Route::name('categories.')->group(function () {
+			Route::get('/categorias', [CategoryController::class, 'list'])->name('list');
+		});
+
+		Route::name('comments.')->group(function () {
+			Route::get('/comentarios', [CommentController::class, 'index'])->name('list');
+		});
+
 		Route::get('/usuarios', [RegisteredUserController::class, 'index']);
 	});
 });
