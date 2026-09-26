@@ -1,15 +1,14 @@
 <x-site.layout>
 	{{-- <h1>Results for {{ $category->title }}</h1> --}}
-	<div class="py-12 bg-emerald-50">
+	<div class="py-6 bg-brown-100">
 		<div class="container mx-auto px-4">
-			<h1 class="text-3xl md:text-4xl font-bold mb-4 text-brown-700">{{ $category->title }}</h1>
-			<p class="text-brown-600 max-w-3xl">Novidades, dicas e reflexões sobre o mundo de tecnologia e como ela afeta nossas vidas.</p>
+			<h1 class="font-serif text-3xl md:text-4xl font-bold mb-4 text-brown-700">{{ $category->title }}</h1>
 		</div>
 	</div>
 	<section class="container mx-auto px-4 py-8">
 		@if(count($posts) > 0)
 			<div class="mb-12">
-				<x-site.section-title>Todos os posts em {{ $category->title }}</x-site.section-title>
+				<x-site.section-title>Todos os posts em <strong>{{ $category->title }}</strong></x-site.section-title>
 				<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
 					@foreach ($posts as $post)
 						<x-site.recent-post-card :$post />

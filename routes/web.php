@@ -14,7 +14,8 @@ Route::prefix('/')->name('blog.')->group(function () {
 
 	Route::get('/', [PostController::class, 'index'])->name('home');
 
-	Route::get('/posts/{slug}', [PostController::class, 'show']);
+	Route::get('/posts/{slug}', [PostController::class, 'show'])->name('post');
+	Route::get('/categories/{slug}', [CategoryController::class, 'show'])->name('categorie');
 
 	Route::middleware('guest')->group(function () {
 		Route::get('cadastro', [RegisteredUserController::class, 'create'])->name('register');
@@ -27,7 +28,6 @@ Route::prefix('/')->name('blog.')->group(function () {
 	Route::middleware('auth')->group(function () {
 		Route::delete('/logout', [SessionController::class, 'destroy']);
 
-		Route::get('/categories/{slug}', [CategoryController::class, 'show']);
 
 		Route::name('comments.')->group(function () {
 			Route::post('/posts/{post}/comentarios', [CommentController::class, 'store'])->name('store');

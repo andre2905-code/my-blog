@@ -26,7 +26,7 @@
 					</div>
 				</div>
 
-				<div class="post-content container mx-auto px-4 py-8">
+				<div class="post-content container mx-auto px-4 py-8 text-brown-800">
 					<!-- <x-site.page-heading>{{ $post->title }}</x-site.page-heading> -->
 					<div class="space-y-4">{!! $post->content !!}</div>
 				</div>
