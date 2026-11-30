@@ -37,15 +37,26 @@
 						</x-site.nav-link>
 					@endforeach
 
-					<div class="flex ml-4">
-						<a href="{{ route('blog.login') }}" class="border border-gray-100 px-3 h-9 flex items-center justify-center gap-1 text-gray-700 rounded-md text-2sm font-medium">
-							<span>Entrar</span>
-						</a>
-						<a href="{{ route('blog.register') }}"
-							class="border border-gray-100 px-3 h-9 flex items-center justify-center gap-1 text-white rounded-md text-2sm font-medium bg-brown-900 ml-2">
-							<span>Cadastrar</span>
-						</a>
-					</div>
+					@guest
+						<div class="flex ml-4">
+							<a href="{{ route('blog.login') }}" class="border border-gray-100 px-3 h-9 flex items-center justify-center gap-1 text-gray-700 rounded-md text-2sm font-medium">
+								<span>Entrar</span>
+							</a>
+							<a href="{{ route('blog.register') }}"
+								class="border border-gray-100 px-3 h-9 flex items-center justify-center gap-1 text-white rounded-md text-2sm font-medium bg-brown-900 ml-2">
+								<span>Cadastrar</span>
+							</a>
+						</div>
+					@endguest
+
+					@auth
+						<div class="flex ml-4">
+							<a href="/perfil" class="border border-gray-100 px-3 h-9 flex items-center justify-center gap-1 text-gray-700 rounded-md text-2sm font-medium">
+								<i class="ph-bold ph-user"></i>
+								{{-- <span>{{ auth()->user()->name }}</span> --}}
+							</a>
+						</div>
+					@endauth
 				</nav>
 			</div>
 

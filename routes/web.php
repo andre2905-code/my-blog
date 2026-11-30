@@ -28,6 +28,9 @@ Route::prefix('/')->name('blog.')->group(function () {
 	Route::middleware('auth')->group(function () {
 		Route::delete('/logout', [SessionController::class, 'destroy']);
 
+		Route::name('profile.')->group(function () {
+			Route::get('/perfil', [RegisteredUserController::class, 'show'])->name('show');
+		});
 
 		Route::name('comments.')->group(function () {
 			Route::post('/posts/{post}/comentarios', [CommentController::class, 'store'])->name('store');

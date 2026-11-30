@@ -38,4 +38,11 @@ class RegisteredUserController extends Controller
 
 		return view('users.common-users-listing', compact('users'));
 	}
+
+	public function show()
+	{
+		$user = Auth::user();
+
+		return view('site.auth.profile', compact('user'));
+	}
 }
