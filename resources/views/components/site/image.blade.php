@@ -8,7 +8,7 @@
 	}
 
 	if ($size === 'large') {
-		$class = 'w-full h-48';
+		$class = 'w-full h-48 object-cover';
 	}
 
 	if ($size === 'cover') {

@@ -1,0 +1,15 @@
+#!/bin/sh
+set -eu
+
+APP_UID=$(id -u)
+APP_GID=$(id -g)
+
+if [ "$APP_UID" -eq 0 ]; then
+    echo "Run this script as your regular user, not as root or with sudo." >&2
+    exit 1
+fi
+
+export APP_UID APP_GID
+export COMPOSER_NO_DEV=0
+
+exec docker compose "$@"

@@ -64,3 +64,14 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+
+## Docker
+
+For local development, use `./bin/compose` so the PHP container runs with your host UID/GID:
+
+```sh
+./bin/compose up -d --build
+./bin/compose exec app php artisan
+```
+
+The wrapper detects the current user's IDs automatically; do not run it with `sudo`. The image defaults to the unprivileged `www-data` account when Compose is run directly, as in production. When deploying with bind mounts, ensure `storage` and `bootstrap/cache` are writable by that account.
